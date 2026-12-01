@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonoa - Contacta'ns</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/formulari.css">
+</head>
+
+<body>
+    <!-- Cabecera de la página -->
+    <header>
+        <div class="capcalera">
+            <h1 class="logo">Bon<span>oa</span></h1>
+            <a class="cistell-enllac" href="cistell.html">Cistell (3)</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inici</a></li>
+                <li><a href="processadors.html">Productes</a></li>
+                <li><a href="contacte.html">Contacta'ns</a></li>
+                <li><a href="cistell.html">Cistell</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <div class="contingut-principal">
+        <h2>Contacta'ns</h2>
+        <p class="subtitol">Tens algun dubte sobre un producte o una comanda? Escriu-nos i et respondrem en 24 hores.</p>
+
+        <form class="form-contacte" action="#" method="post">
+
+            <!-- BLOC 1: DADES -->
+            <fieldset>
+                <legend>Les teves dades</legend>
+
+                <label for="nom">Nom i cognoms</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Correu electrònic</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefon">Telèfon (opcional)</label>
+                <input type="tel" id="telefon" name="telefon" placeholder="9 xifres" pattern="[0-9]{9}">
+            </fieldset>
+
+            <!-- BLOC 2: CONSULTA -->
+            <fieldset>
+                <legend>La teva consulta</legend>
+
+                <label for="motiu">Motiu del contacte</label>
+                <select id="motiu" name="motiu" required>
+                    <option value="">Tria un motiu</option>
+                    <option value="producte">Dubte sobre un producte</option>
+                    <option value="comanda">Estat d'una comanda</option>
+                    <option value="app">Aplicació i targeta Bonoa</option>
+                    <option value="altres">Altres</option>
+                </select>
+
+                <label for="comanda">Número de comanda (opcional)</label>
+                <input type="text" id="comanda" name="comanda" placeholder="Per exemple: BO-12345">
+
+                <fieldset>
+                    <legend>Com prefereixes que et contestem?</legend>
+                    <label><input type="radio" name="resposta" value="correu" checked> Per correu</label>
+                    <label><input type="radio" name="resposta" value="telefon"> Per telèfon</label>
+                </fieldset>
+
+                <label for="missatge">Missatge</label>
+                <textarea id="missatge" name="missatge" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+            </fieldset>
+
+            <label><input type="checkbox" name="privacitat" value="si" required> He llegit i accepto la política de privacitat.</label>
+
+            <!-- BOTONS -->
+            <div class="botons">
+                <button type="reset">Esborra-ho tot</button>
+                <button type="submit">Envia el missatge</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Pié de página -->
+    <footer>&copy; 2026 Bonoa &middot; Pàgina de pràctiques</footer>
+</body>
+
+</html>

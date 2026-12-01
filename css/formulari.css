@@ -1,6 +1,7 @@
 .form-contacte {
-    border: none;
-    padding: 0;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
 }
 
 .form-contacte fieldset {
@@ -12,13 +13,33 @@
 
 .form-contacte legend {
     font-weight: bold;
+    color: #cc3300;
 }
 
+.form-contacte fieldset fieldset legend {
+    color: #1f2937;
+}
+
+.form-contacte label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-contacte input,
+.form-contacte textarea,
 .form-contacte select {
     width: 100%;
     padding: 10px;
     margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: sans-serif;
     box-sizing: border-box;
+}
+
+.form-contacte textarea {
+    height: 130px;
 }
 
 .form-contacte input:valid {
@@ -45,9 +66,19 @@
     text-align: right;
 }
 
+.form-contacte button {
+    background-color: #ff8c1a;
+    color: white;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: 2px solid #ff8c1a;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
 .form-contacte button[type="reset"] {
     background-color: white;
-    color: #00250b;
-    border: 2px solid #00250b;
+    color: #cc3300;
+    border: 2px solid #ff8c1a;
     margin-right: 10px;
 }

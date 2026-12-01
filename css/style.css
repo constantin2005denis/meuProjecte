@@ -1,146 +1,223 @@
 body {
-	background-image: url('../images/aguacates_seamless_suave.gif');
-
 	margin: 0;
+	background-color: #f3f4f6;
+	font-family: sans-serif;
+	color: #1f2937;
+}
+
+/* Capçalera */
+.capcalera {
+	background-color: #1e3d2b;
+	padding: 20px 35px;
+	overflow: hidden;
+}
+
+.logo {
+	float: left;
+	margin: 0;
+	font-size: 28px;
+	color: white;
+}
+
+.logo span {
+	color: #ff8c1a;
+}
+
+.cistell-enllac {
+	float: right;
+	color: white;
+	font-weight: bold;
+	text-decoration: none;
+	margin-top: 8px;
 }
 
 /* Estils del menú */
 nav ul {
 	margin: 0;
+	padding: 0;
 	list-style: none;
-	background-color: rgb(40, 27, 27);
+	background-color: #2f5a41;
 	overflow: hidden;
 }
 
 nav ul li {
-	margin: 20px;
 	float: left;
 }
 
 nav ul li a {
+	display: block;
+	padding: 15px 20px;
 	text-decoration: none;
 	color: white;
+}
+
+/* Contingut */
+.contingut-principal {
+	width: 900px;
+	margin: 25px auto;
+	padding: 10px;
+}
+
+h2 {
+	color: #1e3d2b;
+}
+
+.subtitol {
+	color: #6b7280;
+}
+
+/* Bàner */
+.banner {
+	background-color: #2f5a41;
+	color: white;
+	padding: 35px;
+	border-radius: 10px;
+}
+
+.banner h2 {
+	color: white;
+	font-size: 34px;
+	margin: 15px 0;
+}
+
+.etiqueta {
+	background-color: #ff8c1a;
+	color: white;
+	font-weight: bold;
+	padding: 5px 12px;
+	border-radius: 15px;
+}
+
+.boto {
+	display: inline-block;
+	background-color: #ff8c1a;
+	color: white;
+	font-weight: bold;
+	text-decoration: none;
+	padding: 12px 24px;
+	border-radius: 6px;
+	border: none;
+	cursor: pointer;
+}
+
+/* Avantatges */
+.avantatges {
+	display: flex;
+	background-color: white;
+	border-radius: 10px;
+	margin: 20px 0;
+	padding: 15px;
+	text-align: center;
 	font-weight: bold;
 }
 
-/* Estils del footer */
+.avantatges p {
+	margin: 0;
+	width: 33%;
+}
 
-footer {
-	padding: 20px;
-	background-color: rgb(40, 27, 27);
-	color: white;
+/* Categories i productes */
+.contenidor-targetes {
+	display: flex;
+}
+
+.targeta {
+	background-color: white;
+	border-radius: 10px;
+	padding: 18px;
+	margin-right: 20px;
+	width: 260px;
+}
+
+.categoria {
+	text-align: center;
+	width: 180px;
+}
+
+.categoria a {
+	text-decoration: none;
+	color: #1f2937;
 	font-weight: bold;
+}
+
+.cercle {
+	background-color: #1e3d2b;
+	color: #ff8c1a;
+	font-weight: bold;
+	width: 70px;
+	height: 70px;
+	line-height: 70px;
+	border-radius: 35px;
+	margin: 0 auto 10px auto;
+}
+
+.imatge-producte {
+	background-color: #d1d5db;
+	color: #6b7280;
+	font-size: 28px;
+	font-weight: bold;
+	text-align: center;
+	line-height: 150px;
+	height: 150px;
+	border-radius: 8px;
+}
+
+.marca {
+	color: #6b7280;
+	font-size: 13px;
+	margin: 10px 0 5px 0;
+}
+
+.nom-producte {
+	font-weight: bold;
+	margin: 5px 0;
+}
+
+.preu {
+	color: #cc3300;
+	font-size: 22px;
+	font-weight: bold;
+	margin: 12px 0;
+}
+
+.targeta .boto {
+	display: block;
 	text-align: center;
 }
 
-
-
-p {
-	width: 400px;
-}
-h1, h2, h3, p { margin: 20p; color: rgb(77, 1, 124);}
-h2 { margin: 20px; color: rgb(91, 67, 111);}
-h4 { margin: 25px; color: rgb(147, 61, 196);}
-p { margin: 27px; color: rgb(44, 4, 75);}
-
-
-img {
-	width:90px; height: 125px;
-    border-radius: 25px;
-    border: 3px solid black;
-    box-shadow: 3px 3px 20px 3px #000000;
-    margin: 10px;
-}
-
-li {
-	list-style-type: none;
-	background-color: rgb(93, 65, 80);
-	overflow: hidden;
-	float: left;
-}
-
-li a {
-	display: block;
-	padding: 2px 26px;
-}
-
-.contingut-principal {
-	margin: 10px;
-	color: #333333;
-	width: 800px;
-}
-
-.img-principal {
-	margin-right: 20px;
-	border-radius: 15px;
-	border: 5px solid rgb(0, 0, 0);
-	box-shadow: 5px 5px 15px 5px #000000;
-}
-
-.img-secundaria {
-	border-radius: 15px;
-	border: 5px solid rgb(0, 0, 0);
-	width: 100px;
-}
-
-
-.contenedor-tarjetas {
-  display: flex;
-  padding: 20px;
-}
-
-.tarjeta-texto {
-   margin: 10px;
-   background-color: rgb(215, 213, 213);
-  
-  width:330px; height: 120px;
-  
-  padding: 25px;
-  border-radius: 20px;
-  border: 1px solid #b5b5b5;
-  box-shadow: 3px 3px 20px 3px #000000;
+/* Taula del cistell */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background-color: white;
+	border-radius: 10px;
 }
 
 table, th, td {
-    border: 1px solid gray;
+	border: 1px solid #d1d5db;
 }
 
-.Seguretat { background-color: #c2e0c6; }
-.Projecte { background-color: #b3d9ff; }
-.Tutoria { background-color: #fff2b3; }
-.Optatiu { background-color: #f7c6d9; }
-.blanco { background-color: #fffdfe; }
+th, td {
+	padding: 12px;
+	text-align: left;
+}
 
+th {
+	background-color: #1e3d2b;
+	color: white;
+}
 
-.form-contacte {
-    border: 2px solid #222;
-    border-radius: 10px;
-    padding: 30px;
+.total {
+	text-align: right;
+	font-size: 22px;
+	font-weight: bold;
+	margin: 20px 0;
 }
-.form-contacte label {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 8px;
-}
-.form-contacte input,
-.form-contacte textarea {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 20px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-family: sans-serif;
-    box-sizing: border-box;
-}
-.form-contacte textarea {
-    height: 130px;
-}
-.form-contacte button {
-    background-color: #00250b;
-    color: rgb(133, 177, 0);
-    font-weight: bold;
-    padding: 12px 24px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
+
+/* Peu de pàgina */
+footer {
+	padding: 25px 35px;
+	background-color: #1e3d2b;
+	color: white;
+	font-size: 14px;
 }

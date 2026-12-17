@@ -8,6 +8,7 @@ body {
 /* Capçalera */
 .capcalera {
 	background-color: #1e3d2b;
+	background-image: url('../images/aguacates_cabecera.gif');
 	padding: 20px 35px;
 	overflow: hidden;
 }
@@ -19,8 +20,13 @@ body {
 	color: white;
 }
 
-.logo span {
-	color: #ff8c1a;
+.logo a {
+	color: white;
+	text-decoration: none;
+}
+
+.logo img {
+	vertical-align: middle;
 }
 
 .cistell-enllac {
@@ -28,7 +34,7 @@ body {
 	color: white;
 	font-weight: bold;
 	text-decoration: none;
-	margin-top: 8px;
+	margin-top: 14px;
 }
 
 /* Estils del menú */
@@ -66,28 +72,7 @@ h2 {
 	color: #6b7280;
 }
 
-/* Bàner */
-.banner {
-	background-color: #2f5a41;
-	color: white;
-	padding: 35px;
-	border-radius: 10px;
-}
-
-.banner h2 {
-	color: white;
-	font-size: 34px;
-	margin: 15px 0;
-}
-
-.etiqueta {
-	background-color: #ff8c1a;
-	color: white;
-	font-weight: bold;
-	padding: 5px 12px;
-	border-radius: 15px;
-}
-
+/* Botons */
 .boto {
 	display: inline-block;
 	background-color: #ff8c1a;
@@ -98,6 +83,15 @@ h2 {
 	border-radius: 6px;
 	border: none;
 	cursor: pointer;
+	font-family: inherit;
+	font-size: 16px;
+	margin-right: 10px;
+}
+
+/* Imatge de portada (900x225) */
+.portada {
+	display: block;
+	border-radius: 10px;
 }
 
 /* Avantatges */
@@ -151,14 +145,9 @@ h2 {
 	margin: 0 auto 10px auto;
 }
 
-.imatge-producte {
-	background-color: #d1d5db;
-	color: #6b7280;
-	font-size: 28px;
-	font-weight: bold;
-	text-align: center;
-	line-height: 150px;
-	height: 150px;
+/* Les imatges ja tenen la mida correcta (224x224) */
+.targeta img {
+	display: block;
 	border-radius: 8px;
 }
 
@@ -182,6 +171,8 @@ h2 {
 
 .targeta .boto {
 	display: block;
+	width: 100%;
+	margin-right: 0;
 	text-align: center;
 }
 
